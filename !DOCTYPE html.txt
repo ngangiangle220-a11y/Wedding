@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thiệp Cưới | Minh & Lan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#fffaf7;
+color:#444;
+line-height:1.7;
+}
+
+section{
+padding:80px 20px;
+text-align:center;
+}
+
+.hero{
+
+height:100vh;
+
+background:url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=80") center/cover;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+}
+
+.hero::before{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+
+position:relative;
+color:white;
+z-index:2;
+
+}
+
+.hero h1{
+font-family:"Great Vibes";
+font-size:70px;
+}
+
+.hero h2{
+font-size:24px;
+margin-top:10px;
+}
+
+.btn{
+
+display:inline-block;
+
+margin-top:30px;
+
+padding:14px 28px;
+
+background:white;
+
+color:#444;
+
+border-radius:30px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+.title{
+
+font-size:42px;
+
+font-family:"Great Vibes";
+
+margin-bottom:30px;
+
+color:#b8860b;
+
+}
+
+.countdown{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+margin-top:30px;
+
+flex-wrap:wrap;
+
+}
+
+.box{
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+width:100px;
+
+}
+
+.box h3{
+
+font-size:35px;
+
+color:#c89b3c;
+
+}
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:15px;
+
+margin-top:40px;
+
+}
+
+.gallery img{
+
+width:100%;
+
+border-radius:12px;
+
+height:250px;
+
+object-fit:cover;
+
+}
+
+.timeline{
+
+max-width:600px;
+
+margin:auto;
+
+text-align:left;
+
+}
+
+.timeline div{
+
+padding:20px;
+
+border-left:3px solid #c89b3c;
+
+margin-left:20px;
+
+position:relative;
+
+}
+
+.timeline div::before{
+
+content:"";
+
+position:absolute;
+
+left:-9px;
+
+top:28px;
+
+width:15px;
+
+height:15px;
+
+background:#c89b3c;
+
+border-radius:50%;
+
+}
+
+form{
+
+max-width:500px;
+
+margin:auto;
+
+}
+
+input,select{
+
+width:100%;
+
+padding:15px;
+
+margin:10px 0;
+
+border-radius:8px;
+
+border:1px solid #ddd;
+
+}
+
+button{
+
+padding:15px 30px;
+
+border:none;
+
+background:#c89b3c;
+
+color:white;
+
+font-size:16px;
+
+border-radius:30px;
+
+cursor:pointer;
+
+}
+
+footer{
+
+background:#222;
+
+color:white;
+
+padding:30px;
+
+text-align:center;
+
+}
+
+iframe{
+
+width:100%;
+
+height:350px;
+
+border:none;
+
+border-radius:12px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Minh & Lan</h1>
+
+<h2>Chúng mình sắp kết hôn</h2>
+
+<p>15 • 11 • 2026</p>
+
+<a href="#story" class="btn">Xem Thiệp</a>
+
+</div>
+
+</section>
+
+<section id="story">
+
+<h2 class="title">Câu chuyện của chúng mình</h2>
+
+<div class="timeline">
+
+<div>
+<h3>2019</h3>
+<p>Lần đầu gặp nhau.</p>
+</div>
+
+<div>
+<h3>2021</h3>
+<p>Bắt đầu hẹn hò.</p>
+</div>
+
+<div>
+<h3>2024</h3>
+<p>Cầu hôn.</p>
+</div>
+
+<div>
+<h3>2026</h3>
+<p>Ngày cưới.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Đếm ngược</h2>
+
+<div class="countdown">
+
+<div class="box">
+<h3 id="days">0</h3>
+Ngày
+</div>
+
+<div class="box">
+<h3 id="hours">0</h3>
+Giờ
+</div>
+
+<div class="box">
+<h3 id="minutes">0</h3>
+Phút
+</div>
+
+<div class="box">
+<h3 id="seconds">0</h3>
+Giây
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Album</h2>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/500/700?1">
+
+<img src="https://picsum.photos/500/700?2">
+
+<img src="https://picsum.photos/500/700?3">
+
+<img src="https://picsum.photos/500/700?4">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Địa điểm</h2>
+
+<p>Trung tâm Hội nghị ABC</p>
+
+<br>
+
+<iframe
+src="https://www.google.com/maps?q=Ho%20Chi%20Minh&output=embed">
+</iframe>
+
+</section>
+
+<section>
+
+<h2 class="title">Xác nhận tham dự</h2>
+
+<form>
+
+<input placeholder="Họ và tên">
+
+<select>
+
+<option>Có tham dự</option>
+
+<option>Không tham dự</option>
+
+</select>
+
+<button type="submit">Gửi xác nhận</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<h2>Rất hân hạnh được đón tiếp ❤️</h2>
+
+<p>Minh & Lan</p>
+
+</footer>
+
+<script>
+
+const weddingDate=new Date("Nov 15,2026 10:00:00").getTime();
+
+setInterval(()=>{
+
+let now=new Date().getTime();
+
+let distance=weddingDate-now;
+
+let d=Math.floor(distance/(1000*60*60*24));
+
+let h=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+let m=Math.floor((distance%(1000*60*60))/(1000*60));
+
+let s=Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("days").innerHTML=d;
+
+document.getElementById("hours").innerHTML=h;
+
+document.getElementById("minutes").innerHTML=m;
+
+document.getElementById("seconds").innerHTML=s;
+
+},1000);
+
+</script>
+
+</body>
+</html>
